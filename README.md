@@ -6,7 +6,7 @@ If you are new to cybersecurity, this is a great tool to understand how computer
 
 ---
 
-## 📖 What is a Port Scanner? (Simply Explained)
+## 📖 What is a Port Scanner? 
 
 Imagine your computer (or any server on the internet) is a giant hotel with 65,535 different rooms. Each of these rooms has a door, and these doors are called **"ports."**
 
